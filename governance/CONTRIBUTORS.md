@@ -22,6 +22,7 @@
 - [TIN TUN AUNG (@rayguo17)](https://github.com/rayguo17/)
 - [Usman Baba Yahaya (@uthmaniv)](https://github.com/uthmaniv)
 - [Veyndan Stuart (@veyndan)](https://github.com/veyndan)
+- [Xabier Rodríguez (@calvaris)](https://github.com/calvaris)
 
 > [!NOTE]
 > Check the [`README.md` file](README.md) for more information about the Servo project governance model.
